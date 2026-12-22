@@ -1,0 +1,47 @@
+{
+  "cartpole_sac": {
+    "gamma": 0.99,
+    "lr": 0.001,
+    "grid_test_reward": 500.0
+  },
+  "cartpole_ppo": {
+    "gamma": 0.99,
+    "lr": 0.0001,
+    "grid_test_reward": 500.0
+  },
+  "cartpole_a2c": {
+    "gamma": 0.99,
+    "lr": 0.001,
+    "grid_test_reward": 500.0
+  },
+  "acrobot_sac": {
+    "gamma": 0.99,
+    "lr": 1e-05,
+    "grid_test_reward": -199.815
+  },
+  "acrobot_ppo": {
+    "gamma": 0.99,
+    "lr": 0.001,
+    "grid_test_reward": -92.155
+  },
+  "acrobot_a2c": {
+    "gamma": 0.9,
+    "lr": 0.001,
+    "grid_test_reward": -305.355
+  },
+  "mountaincar_sac": {
+    "gamma": 0.5,
+    "lr": 0.001,
+    "grid_test_reward": -200.0
+  },
+  "mountaincar_ppo": {
+    "gamma": 0.5,
+    "lr": 0.001,
+    "grid_test_reward": -200.0
+  },
+  "mountaincar_a2c": {
+    "gamma": 0.5,
+    "lr": 0.001,
+    "grid_test_reward": -200.0
+  }
+}

@@ -1,0 +1,8 @@
+CMPS458 Reinforcement Learning - Assignment 4 (SAC, PPO, A2C)
+
+Team members:
+  1. Youssef Mohamed Abdelfatah   ID: 1220299
+  2. Mahmoud Mohamed Attia         ID: 4230175
+
+GitHub repository: https://github.com/mahmouddattiaa/Assignment4
+Weights & Biases report: https://forge.coreweave.com/wandb/mahmoudhodavic1-uni/RL-Assignment4-PolicyGradient/reports/CMPS458-Assignment-4-SAC-PPO-A2C-on-Classic-Control--VmlldzoxODQ2ODA2MA

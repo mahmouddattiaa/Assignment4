@@ -1,0 +1,6 @@
+gymnasium[classic-control]>=1.0
+torch
+wandb
+numpy
+matplotlib
+moviepy      # needed by gymnasium RecordVideo
